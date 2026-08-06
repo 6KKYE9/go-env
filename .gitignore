@@ -1,1 +1,10 @@
 .test.env
+
+# build artifacts stay out of the repo
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
