@@ -1,6 +1,6 @@
 # go-env
 
-解析 `.env` 文件的小工具，自己写了解析逻辑。
+想临时起个服务、查个 IP、探个端口，还要装一堆东西？没必要。
 
 ```bash
 go run . show .env        # 列出 KEY=VALUE（支持 # 注释、空行、带引号 VALUE）
