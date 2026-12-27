@@ -1,10 +1,12 @@
 // go-env 是 .env 文件解析/查看工具（自己解析，不依赖 godotenv）。
 // 子命令：
-//   show <文件>            解析并列出 KEY=VALUE
-//   get  <文件> <KEY>      取某个键的值
-//   export <文件>          输出可被 shell `eval`/source 的 export 语句
-//   set  <文件> <KEY> <值> 新增或修改一个键并写回（保留其它行与注释）
-//   del  <文件> <KEY>      删除一个键并写回
+//
+//	show <文件>            解析并列出 KEY=VALUE
+//	get  <文件> <KEY>      取某个键的值
+//	export <文件>          输出可被 shell `eval`/source 的 export 语句
+//	set  <文件> <KEY> <值> 新增或修改一个键并写回（保留其它行与注释）
+//	del  <文件> <KEY>      删除一个键并写回
+//
 // 支持 # 注释、空行、VALUE 带引号。
 package main
 
